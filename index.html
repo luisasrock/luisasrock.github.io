@@ -1,0 +1,812 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>84吃瓜爆料_娱乐圈最新爆料_网红八卦与热点追踪</title>
+<meta name="description" content="84吃瓜爆料聚合娱乐圈与网红圈最新爆料，提供每日瓜点速递、事件时间线、真假分辨指南、网友热评与深度解析，适合关注八卦热点与网络事件的吃瓜群众每天来看。">
+<meta name="keywords" content="娱乐圈八卦,网红爆料,热点事件追踪,瓜点速递,网友热评">
+<style>
+:root{
+  --bg:#0f0d17;
+  --bg-soft:#171325;
+  --panel:#1d1830;
+  --panel-2:#241d3b;
+  --line:#342a52;
+  --line-soft:#2a2344;
+  --text:#efeaf7;
+  --text-2:#c3b8dd;
+  --text-3:#8f83b0;
+  --brand:#ff5c8a;
+  --brand-2:#b46bff;
+  --accent:#ffd166;
+  --green:#4fd1a5;
+  --blue:#5aa9ff;
+  --radius-s:8px;
+  --radius-m:14px;
+  --radius-l:22px;
+  --shadow:0 12px 32px rgba(0,0,0,.38);
+  --font:system-ui,-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;
+  --head-h:60px;
+  --bar-h:38px;
+  --offset:calc(var(--head-h) + var(--bar-h) + 14px);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:var(--font);
+  background:radial-gradient(1200px 600px at 80% -10%,#2a1b45 0%,transparent 60%),var(--bg);
+  color:var(--text);
+  line-height:1.7;
+  -webkit-font-smoothing:antialiased;
+}
+a{color:inherit;text-decoration:none}
+img{max-width:100%;display:block}
+h1,h2,h3,h4{margin:0;line-height:1.35}
+p{margin:0 0 .9em}
+[id]{scroll-margin-top:var(--offset)}
+.wrap{width:min(100% - 32px,1320px);margin-inline:auto}
+
+/* 吸顶公告条 */
+.notice-bar{
+  position:sticky;top:0;z-index:60;
+  height:var(--bar-h);
+  display:flex;align-items:center;
+  background:linear-gradient(90deg,#ff5c8a,#b46bff 60%,#5aa9ff);
+  color:#150d22;font-size:13px;font-weight:600;
+  overflow:hidden;
+}
+.notice-bar .wrap{display:flex;align-items:center;gap:10px;width:min(100% - 24px,1320px)}
+.notice-bar .dot{width:8px;height:8px;border-radius:50%;background:#150d22;flex:none;animation:blink 1.6s infinite}
+@keyframes blink{50%{opacity:.25}}
+.notice-bar span.txt{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.notice-bar a{margin-left:auto;flex:none;background:#150d22;color:#ffd7e5;padding:2px 10px;border-radius:999px;font-size:12px}
+@media(max-width:740px){.notice-bar a{display:none}}
+
+/* 页头 */
+.site-head{
+  position:sticky;top:var(--bar-h);z-index:55;
+  height:var(--head-h);
+  background:rgba(15,13,23,.9);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.site-head .wrap{height:100%;display:flex;align-items:center;gap:18px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:800;font-size:19px;letter-spacing:.5px;flex:none}
+.brand .mark{width:34px;height:34px;flex:none}
+.brand .name{background:linear-gradient(90deg,#ff8fb4,#c79bff);-webkit-background-clip:text;background-clip:text;color:transparent}
+.nav{display:flex;gap:4px;margin-left:8px;overflow-x:auto;scrollbar-width:none}
+.nav::-webkit-scrollbar{display:none}
+.nav a{padding:7px 11px;border-radius:999px;font-size:14px;color:var(--text-2);white-space:nowrap;transition:.2s}
+.nav a:hover,.nav a:focus-visible{background:var(--panel-2);color:#fff;outline:none}
+.head-actions{margin-left:auto;display:flex;gap:8px;flex:none}
+.search-box{position:relative;display:flex;align-items:center}
+.search-box input{
+  width:170px;padding:7px 12px 7px 30px;border-radius:999px;border:1px solid var(--line);
+  background:var(--panel);color:var(--text);font-size:13px;font-family:inherit;transition:.2s;
+}
+.search-box input:focus{outline:none;border-color:var(--brand);width:200px;background:var(--panel-2)}
+.search-box .ico{position:absolute;left:10px;font-size:12px;color:var(--text-3);pointer-events:none}
+.btn-primary{
+  padding:8px 16px;border-radius:999px;border:none;cursor:pointer;
+  background:linear-gradient(90deg,#ff5c8a,#b46bff);color:#fff;font-weight:700;font-size:13px;font-family:inherit;
+  transition:.2s;
+}
+.btn-primary:hover{filter:brightness(1.12)}
+@media(max-width:1024px){.nav{display:none}}
+@media(max-width:740px){
+  .search-box input{width:120px}
+  .search-box input:focus{width:150px}
+  .head-actions .btn-primary{display:none}
+}
+
+/* 首屏 */
+.hero{padding:44px 0 30px;position:relative;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:1.15fr .85fr;gap:40px;align-items:center}
+.hero-eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:13px;color:var(--brand);background:rgba(255,92,138,.12);border:1px solid rgba(255,92,138,.3);padding:4px 12px;border-radius:999px;font-weight:600}
+.hero h1{font-size:clamp(30px,4.6vw,50px);margin:16px 0 10px;letter-spacing:1px}
+.hero h1 em{font-style:normal;background:linear-gradient(90deg,#ff5c8a,#b46bff 55%,#5aa9ff);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero-lead{color:var(--text-2);font-size:15.5px;max-width:560px}
+.hero-cta{display:flex;gap:12px;margin-top:22px;flex-wrap:wrap}
+.btn-ghost{padding:8px 18px;border-radius:999px;border:1px solid var(--line);color:var(--text-2);font-size:13px;font-weight:600;background:var(--panel);cursor:pointer;font-family:inherit;transition:.2s}
+.btn-ghost:hover{border-color:var(--brand-2);color:#fff}
+.hero-stats{display:flex;gap:26px;margin-top:26px;flex-wrap:wrap}
+.hero-stats div{font-size:13px;color:var(--text-3)}
+.hero-stats strong{display:block;font-size:22px;color:var(--text);font-weight:800}
+.hero-visual{position:relative;aspect-ratio:1/1;max-width:420px;margin-left:auto;width:100%}
+.hero-visual svg{width:100%;height:100%}
+@media(max-width:900px){
+  .hero .wrap{grid-template-columns:1fr;gap:24px}
+  .hero-visual{max-width:340px;margin:0 auto}
+}
+
+/* 主布局：左侧单栏 */
+.layout{display:grid;grid-template-columns:232px 1fr;gap:30px;align-items:start;padding-bottom:50px}
+.side-nav{position:sticky;top:var(--offset);background:var(--panel);border:1px solid var(--line);border-radius:var(--radius-m);padding:16px;box-shadow:var(--shadow)}
+.side-nav h2{font-size:12px;letter-spacing:2px;color:var(--text-3);font-weight:700;margin-bottom:10px;text-transform:uppercase}
+.side-nav ul{list-style:none;margin:0;padding:0;display:grid;gap:2px}
+.side-nav a{display:flex;align-items:center;gap:8px;padding:8px 10px;border-radius:var(--radius-s);font-size:14px;color:var(--text-2);transition:.18s}
+.side-nav a:hover,.side-nav a:focus-visible{background:var(--panel-2);color:#fff;outline:none}
+.side-nav a .n{font-size:11px;color:var(--brand);font-weight:700;min-width:16px}
+.side-nav .tip{margin-top:14px;padding-top:12px;border-top:1px solid var(--line-soft);font-size:12px;color:var(--text-3)}
+@media(max-width:1024px){.layout{grid-template-columns:1fr}.side-nav{position:static;order:2}}
+@media(max-width:1024px){.side-nav ul{grid-template-columns:repeat(auto-fill,minmax(150px,1fr));display:grid}}
+
+/* 通用板块 */
+.section{margin-bottom:44px}
+.sec-head{display:flex;align-items:flex-end;gap:12px;margin-bottom:18px;flex-wrap:wrap}
+.sec-head h2{font-size:22px;letter-spacing:.5px;position:relative;padding-left:14px}
+.sec-head h2::before{content:"";position:absolute;left:0;top:6px;bottom:6px;width:4px;border-radius:2px;background:linear-gradient(180deg,#ff5c8a,#b46bff)}
+.sec-head .sub{font-size:13px;color:var(--text-3);margin-left:auto}
+.tag{display:inline-block;font-size:11.5px;padding:2px 9px;border-radius:999px;background:var(--panel-2);color:var(--text-2);border:1px solid var(--line-soft);white-space:nowrap}
+.tag-hot{background:rgba(255,92,138,.15);color:#ff9fbb;border-color:rgba(255,92,138,.35)}
+.tag-new{background:rgba(79,209,165,.13);color:#7ee3c2;border-color:rgba(79,209,165,.3)}
+.tag-blue{background:rgba(90,169,255,.13);color:#93c3ff;border-color:rgba(90,169,255,.3)}
+.tag-gold{background:rgba(255,209,102,.13);color:#ffd98a;border-color:rgba(255,209,102,.3)}
+
+/* 领域概览 */
+.overview{background:linear-gradient(135deg,var(--panel),var(--panel-2));border:1px solid var(--line);border-radius:var(--radius-l);padding:26px 28px;box-shadow:var(--shadow)}
+.overview p{color:var(--text-2);font-size:15px}
+.overview p strong{color:var(--text)}
+.overview .facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin-top:18px}
+.overview .facts div{background:rgba(255,255,255,.04);border:1px solid var(--line-soft);border-radius:var(--radius-m);padding:12px 14px}
+.overview .facts b{display:block;font-size:18px;color:var(--accent)}
+.overview .facts span{font-size:12.5px;color:var(--text-3)}
+
+/* 精选卡片 */
+.card-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:16px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius-m);overflow:hidden;display:flex;flex-direction:column;transition:.22s}
+.card:hover{transform:translateY(-3px);border-color:var(--brand-2);box-shadow:0 14px 30px rgba(180,107,255,.16)}
+.card .thumb{position:relative;aspect-ratio:4/3;overflow:hidden;background:var(--panel-2)}
+.card .thumb img{width:100%;height:100%;object-fit:cover;transition:.4s}
+.card:hover .thumb img{transform:scale(1.05)}
+.card .thumb .badge{position:absolute;top:8px;left:8px;font-size:11px;padding:2px 8px;border-radius:999px;background:rgba(15,13,23,.78);color:#ffd7e5;border:1px solid rgba(255,92,138,.4);backdrop-filter:blur(4px)}
+.card .body{padding:13px 14px 15px;display:flex;flex-direction:column;gap:7px;flex:1}
+.card h3{font-size:15.5px;color:#fff}
+.card .desc{font-size:13px;color:var(--text-2);line-height:1.6;flex:1}
+.card .meta{display:flex;align-items:center;gap:8px;font-size:12px;color:var(--text-3);flex-wrap:wrap}
+.card .meta .heat{color:var(--brand);font-weight:700}
+
+/* 动态列表 */
+.feed{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius-m);overflow:hidden}
+.feed li{display:flex;gap:12px;padding:12px 16px;border-bottom:1px solid var(--line-soft);align-items:flex-start;list-style:none}
+.feed li:last-child{border-bottom:none}
+.feed .time{font-size:12px;color:var(--brand);font-weight:700;min-width:52px;padding-top:1px;flex:none}
+.feed .txt{font-size:14px;color:var(--text-2)}
+.feed .txt b{color:#fff;font-weight:600}
+.feed ul{margin:0;padding:0}
+
+/* 分类入口 */
+.cats{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:12px}
+.cat{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius-m);padding:14px 16px;transition:.2s}
+.cat:hover{border-color:var(--brand);background:var(--panel-2)}
+.cat b{display:block;font-size:15px;color:#fff}
+.cat span{font-size:12.5px;color:var(--text-3)}
+
+/* 深度解析 */
+.deep{background:linear-gradient(160deg,var(--panel),rgba(36,29,59,.6));border:1px solid var(--line);border-radius:var(--radius-l);padding:28px;box-shadow:var(--shadow)}
+.deep h3{font-size:17.5px;margin:22px 0 8px;color:#fff;display:flex;align-items:center;gap:8px}
+.deep h3::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--brand);flex:none}
+.deep h3:first-child{margin-top:0}
+.deep p{color:var(--text-2);font-size:14.5px}
+.deep ul{margin:0 0 12px;padding-left:20px;color:var(--text-2);font-size:14.5px}
+.deep ul li{margin-bottom:5px}
+.deep ul li b{color:#fff}
+.compare{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:14px 0}
+.compare .col{background:rgba(255,255,255,.035);border:1px solid var(--line-soft);border-radius:var(--radius-m);padding:14px 16px}
+.compare .col h4{font-size:14px;color:var(--accent);margin-bottom:6px}
+.compare .col p{font-size:13px;margin:0;color:var(--text-2)}
+@media(max-width:640px){.compare{grid-template-columns:1fr}}
+
+/* 体验指南 步骤 */
+.steps{counter-reset:step;display:grid;gap:12px}
+.step{display:flex;gap:14px;background:var(--panel);border:1px solid var(--line);border-radius:var(--radius-m);padding:16px 18px;align-items:flex-start}
+.step::before{counter-increment:step;content:counter(step);flex:none;width:30px;height:30px;border-radius:50%;background:linear-gradient(135deg,#ff5c8a,#b46bff);color:#fff;font-weight:800;display:grid;place-items:center;font-size:14px}
+.step h3{font-size:15px;color:#fff;margin-bottom:3px}
+.step p{font-size:13.5px;color:var(--text-2);margin:0}
+
+/* FAQ */
+.faq{display:grid;gap:10px}
+.faq details{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius-m);padding:0 18px;transition:.2s}
+.faq details[open]{border-color:var(--brand-2);background:var(--panel-2)}
+.faq summary{list-style:none;cursor:pointer;padding:14px 0;font-size:15px;color:#fff;font-weight:600;display:flex;align-items:center;gap:10px;outline:none}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";margin-left:auto;color:var(--brand);font-size:20px;font-weight:400;transition:.2s;line-height:1}
+.faq details[open] summary::after{content:"−"}
+.faq summary:focus-visible{color:var(--brand)}
+.faq .ans{padding:0 0 16px;font-size:14px;color:var(--text-2)}
+
+/* 评论 */
+.comments{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:12px}
+.cmt{background:var(--panel);border:1px solid var(--line-soft);border-radius:var(--radius-m);padding:13px 15px}
+.cmt .top{display:flex;align-items:center;gap:8px;margin-bottom:6px}
+.cmt .av{width:26px;height:26px;border-radius:50%;display:grid;place-items:center;font-size:12px;font-weight:800;color:#150d22;flex:none}
+.cmt .nick{font-size:13px;font-weight:700;color:#fff}
+.cmt .when{font-size:11.5px;color:var(--text-3);margin-left:auto}
+.cmt .txt{font-size:13.5px;color:var(--text-2);margin:0}
+.cmt .to{color:var(--brand-2)}
+
+/* 相关资讯 */
+.news{display:grid;gap:14px}
+.news article{display:grid;grid-template-columns:120px 1fr;gap:14px;background:var(--panel);border:1px solid var(--line);border-radius:var(--radius-m);padding:12px;align-items:center;transition:.2s}
+.news article:hover{border-color:var(--brand-2)}
+.news .thumb{aspect-ratio:4/3;border-radius:var(--radius-s);overflow:hidden;background:var(--panel-2)}
+.news .thumb img{width:100%;height:100%;object-fit:cover}
+.news h3{font-size:15px;color:#fff;margin-bottom:3px}
+.news .date{font-size:12px;color:var(--brand);font-weight:600;margin-bottom:4px}
+.news p{font-size:13px;color:var(--text-2);margin:0}
+@media(max-width:640px){.news article{grid-template-columns:90px 1fr}}
+
+/* 相关推荐标签 */
+.reco{display:flex;flex-wrap:wrap;gap:10px}
+.reco a{display:inline-flex;align-items:center;gap:6px;padding:8px 15px;border-radius:999px;background:var(--panel);border:1px solid var(--line);font-size:13.5px;color:var(--text-2);transition:.2s}
+.reco a:hover{border-color:var(--brand);color:#fff;background:var(--panel-2)}
+.reco a::before{content:"#";color:var(--brand-2);font-weight:700}
+
+/* 榜单 */
+.rank{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius-m);overflow:hidden}
+.rank ol{list-style:none;margin:0;padding:0;counter-reset:rk}
+.rank li{display:flex;align-items:center;gap:12px;padding:11px 16px;border-bottom:1px solid var(--line-soft);counter-increment:rk}
+.rank li:last-child{border-bottom:none}
+.rank li::before{content:counter(rk);flex:none;width:22px;height:22px;border-radius:6px;display:grid;place-items:center;font-size:12px;font-weight:800;background:var(--panel-2);color:var(--text-3)}
+.rank li:nth-child(1)::before{background:linear-gradient(135deg,#ff5c8a,#ff9f43);color:#fff}
+.rank li:nth-child(2)::before{background:linear-gradient(135deg,#b46bff,#5aa9ff);color:#fff}
+.rank li:nth-child(3)::before{background:linear-gradient(135deg,#4fd1a5,#5aa9ff);color:#150d22}
+.rank .nm{font-size:14px;color:#fff;font-weight:600}
+.rank .tagline{font-size:12px;color:var(--text-3)}
+.rank .heat{margin-left:auto;font-size:12.5px;color:var(--brand);font-weight:700;flex:none}
+
+/* 页尾 */
+.site-foot{border-top:1px solid var(--line);background:var(--bg-soft);padding:40px 0 26px;margin-top:20px}
+.foot-grid{display:grid;grid-template-columns:1.4fr repeat(3,1fr);gap:28px}
+.foot-brand .brand{font-size:20px;margin-bottom:10px}
+.foot-brand p{font-size:13px;color:var(--text-3);max-width:300px}
+.foot-col h4{font-size:13px;color:#fff;margin-bottom:10px;letter-spacing:1px}
+.foot-col a{display:block;font-size:13px;color:var(--text-3);padding:4px 0;transition:.2s}
+.foot-col a:hover{color:var(--brand)}
+.foot-bottom{margin-top:30px;padding-top:18px;border-top:1px solid var(--line-soft);display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;font-size:12.5px;color:var(--text-3)}
+@media(max-width:900px){.foot-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){.foot-grid{grid-template-columns:1fr}}
+@media(max-width:740px){
+  .hero{padding:30px 0 20px}
+  .overview,.deep{padding:20px 18px}
+  .sec-head h2{font-size:19px}
+}
+/* 搜索过滤高亮 */
+.is-hidden{display:none !important}
+.no-result{display:none;padding:16px;border:1px dashed var(--line);border-radius:var(--radius-m);color:var(--text-3);font-size:14px;text-align:center}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<!-- 吸顶公告条 -->
+<div class="notice-bar" role="region" aria-label="站内公告">
+  <div class="wrap">
+    <span class="dot" aria-hidden="true"></span>
+    <span class="txt">今日新增 27 条瓜点 · 疑似恋情实锤已更新第 4 段 · 年度塌房时间线补录 3 起</span>
+    <a href="#feed">查看今日速递</a>
+  </div>
+</div>
+
+<!-- 吸顶页头 -->
+<header class="site-head">
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="84吃瓜爆料首页">
+      <svg class="mark" viewBox="0 0 40 40" aria-hidden="true">
+        <defs>
+          <linearGradient id="lg1" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0" stop-color="#ff5c8a"/>
+            <stop offset="1" stop-color="#b46bff"/>
+          </linearGradient>
+        </defs>
+        <circle cx="20" cy="20" r="18" fill="none" stroke="url(#lg1)" stroke-width="3"/>
+        <path d="M13 16c2-3 5-4 7-4s5 1 7 4c1.5 2 1 5-1 6.5-1.6 1.2-3 1.5-4 2.5" fill="none" stroke="url(#lg1)" stroke-width="2.6" stroke-linecap="round"/>
+        <circle cx="16" cy="24" r="2.4" fill="#ff5c8a"/>
+        <circle cx="25" cy="23" r="1.6" fill="#b46bff"/>
+      </svg>
+      <span class="name">84吃瓜爆料</span>
+    </a>
+    <nav class="nav" aria-label="主导航">
+      <a href="#overview">领域概览</a>
+      <a href="#picks">精选瓜</a>
+      <a href="#feed">今日速递</a>
+      <a href="#cats">分类</a>
+      <a href="#deep">深度解析</a>
+      <a href="#guide">吃瓜指南</a>
+      <a href="#faq">常见问题</a>
+      <a href="#rank">热榜</a>
+    </nav>
+    <div class="head-actions">
+      <div class="search-box">
+        <span class="ico" aria-hidden="true">🔍</span>
+        <input id="q" type="search" placeholder="搜条目 / 艺人 / 事件" aria-label="站内搜索">
+      </div>
+      <button class="btn-primary" type="button" onclick="document.getElementById('q').focus()">追踪新瓜</button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+  <!-- 首屏 -->
+  <section class="hero">
+    <div class="wrap">
+      <div>
+        <span class="hero-eyebrow">● 每日 9:00 与 21:00 两次更新</span>
+        <h1><em>84吃瓜爆料</em></h1>
+        <p class="hero-lead">聚合娱乐圈与网红圈的真实爆料线索：恋情疑云、合约纠纷、塌房时间线、综艺剪辑争议与直播翻车现场。每条瓜点标注来源强度与证据阶段，帮你分清实锤、传闻与纯属猜测。</p>
+        <div class="hero-cta">
+          <a class="btn-primary" href="#picks" style="padding:10px 22px;font-size:14px">看今日精选 8 条</a>
+          <a class="btn-ghost" href="#guide">先学怎么分辨真假瓜</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>1,246</strong>已跟踪瓜点</div>
+          <div><strong>38</strong>本周新增条目</div>
+          <div><strong>92%</strong>带证据标注</div>
+        </div>
+      </div>
+      <div class="hero-visual" aria-hidden="true">
+        <svg viewBox="0 0 400 400" role="img" aria-label="吃瓜爆料主题视觉：放大镜下的瓜与信息流">
+          <defs>
+            <linearGradient id="hv1" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0" stop-color="#ff5c8a"/><stop offset="1" stop-color="#b46bff"/>
+            </linearGradient>
+            <linearGradient id="hv2" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0" stop-color="#5aa9ff" stop-opacity=".5"/><stop offset="1" stop-color="#4fd1a5" stop-opacity=".1"/>
+            </linearGradient>
+          </defs>
+          <circle cx="200" cy="200" r="170" fill="url(#hv2)"/>
+          <circle cx="200" cy="200" r="170" fill="none" stroke="#342a52" stroke-width="2"/>
+          <ellipse cx="200" cy="200" rx="132" ry="132" fill="none" stroke="#2a2344" stroke-width="1" stroke-dasharray="4 8"/>
+          <g transform="translate(200 200)">
+            <circle r="78" fill="#1d1830" stroke="url(#hv1)" stroke-width="6"/>
+            <path d="M-38 8 q38 -46 76 0 q-38 40 -76 0 z" fill="url(#hv1)" opacity=".9"/>
+            <path d="M-38 8 q38 -18 76 0" fill="none" stroke="#0f0d17" stroke-width="3" opacity=".5"/>
+            <circle cx="-18" cy="4" r="4" fill="#0f0d17"/>
+            <circle cx="14" cy="2" r="3" fill="#0f0d17"/>
+            <path d="M-12 26 q12 8 24 0" fill="none" stroke="#0f0d17" stroke-width="3" stroke-linecap="round"/>
+          </g>
+          <g stroke="url(#hv1)" stroke-width="7" stroke-linecap="round">
+            <line x1="262" y1="262" x2="322" y2="322"/>
+          </g>
+          <g fill="#ffd166" font-family="system-ui" font-weight="800">
+            <rect x="18" y="60" width="86" height="26" rx="13" fill="#241d3b" stroke="#342a52"/>
+            <text x="30" y="78" font-size="12" fill="#ff9fbb">实锤 ●</text>
+            <rect x="296" y="86" width="86" height="26" rx="13" fill="#241d3b" stroke="#342a52"/>
+            <text x="308" y="104" font-size="12" fill="#93c3ff">传闻 ?</text>
+            <rect x="40" y="300" width="86" height="26" rx="13" fill="#241d3b" stroke="#342a52"/>
+            <text x="52" y="318" font-size="12" fill="#7ee3c2">已澄清 ✓</text>
+          </g>
+          <g fill="#ff5c8a" opacity=".85">
+            <circle cx="330" cy="200" r="4"/>
+            <circle cx="70" cy="170" r="3"/>
+            <circle cx="250" cy="60" r="3"/>
+            <circle cx="120" cy="330" r="3"/>
+          </g>
+        </svg>
+      </div>
+    </div>
+  </section>
+
+  <div class="wrap layout">
+    <!-- 左侧频道导航 -->
+    <aside class="side-nav" id="cats" aria-label="频道分类">
+      <h2>频道分类</h2>
+      <ul>
+        <li><a href="#picks"><span class="n">01</span>恋情瓜</a></li>
+        <li><a href="#picks"><span class="n">02</span>塌房实录</a></li>
+        <li><a href="#picks"><span class="n">03</span>综艺剪辑</a></li>
+        <li><a href="#picks"><span class="n">04</span>直播翻车</a></li>
+        <li><a href="#picks"><span class="n">05</span>合约纠纷</a></li>
+        <li><a href="#picks"><span class="n">06</span>网红带货争议</a></li>
+        <li><a href="#picks"><span class="n">07</span>粉丝撕番</a></li>
+        <li><a href="#picks"><span class="n">08</span>旧瓜复查</a></li>
+      </ul>
+      <div class="tip">共 8 个频道 · 每日 9:00 / 21:00 更新。点频道名可跳到分类入口。</div>
+    </aside>
+
+    <!-- 右侧主内容 -->
+    <div>
+      <!-- 1 领域概览 -->
+      <section class="section" id="overview">
+        <div class="sec-head">
+          <h2>这个圈子的爆料，都在聊什么</h2>
+          <span class="sub">领域概览 · 约 420 字</span>
+        </div>
+        <div class="overview">
+          <p><strong>84吃瓜爆料</strong>覆盖的不是单一明星，而是一整条“娱乐圈信息链”：从狗仔跟拍、粉丝站姐路透、品牌解约公告，到艺人工作室的律师声明、综艺成片与被删片段，再到直播间的实时翻车。这些线索往往在不同平台同时冒出来，真假混杂，需要按<strong>证据阶段</strong>来分——<strong>实锤</strong>（多角度视频或官方承认）、<strong>半实锤</strong>（单方截图或当事人沉默）、<strong>传闻</strong>（匿名爆料与二次转述）。</p>
+          <p>当前值得关注的具体方向有几类：一是<strong>恋情疑云</strong>，同款穿搭、同住小区、行程重叠是最常见证据链；二是<strong>合约纠纷</strong>，工作室变更、代言解约、诉讼文书公开往往比小作文更硬；三是<strong>综艺剪辑争议</strong>，成片与花絮对不上是剪辑翻车的经典信号；四是<strong>直播带货争议</strong>，涉及价格、成分与售后三类问题。想看得明白，先认证据类型，再看当事人是否回应，最后才判断热度。</p>
+          <div class="facts">
+            <div><b>1,246</b><span>已跟踪瓜点总数</span></div>
+            <div><b>6 类</b><span>核心爆料类型</span></div>
+            <div><b>3 级</b><span>证据强度分层</span></div>
+            <div><b>48h</b><span>传闻核实窗口</span></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 2 精选内容推荐 -->
+      <section class="section" id="picks">
+        <div class="sec-head">
+          <h2>今日精选瓜 · 8 条值得先看</h2>
+          <span class="sub">按证据强度排序 · 点击卡片查看详情</span>
+        </div>
+        <div class="card-grid" id="pickGrid">
+          <article class="card" data-key="沈知遥 恋情 同小区 实锤">
+            <div class="thumb"><img src="https://picsum.photos/seed/guashenzhiyao01/400/300" width="400" height="300" loading="lazy" alt="沈知遥恋情疑云同小区跟拍画面"><span class="badge">实锤</span></div>
+            <div class="body">
+              <h3>沈知遥深夜同返小区实锤</h3>
+              <div class="meta"><span class="tag tag-hot">恋情瓜</span><span class="tag">跟拍</span><span class="tag">多角度视频</span></div>
+              <p class="desc">连续三晚同返同一小区、同款外套与地库车牌一致，狗仔放出完整时间线。工作室截至发稿未回应，代言方已进入观察期。</p>
+              <div class="meta"><span class="heat">热度 98.6</span><span>· 更新 2h 前</span></div>
+            </div>
+          </article>
+
+          <article class="card" data-key="陆禹 塌房 私信 截图">
+            <div class="thumb"><img src="https://picsum.photos/seed/gualuyu02/400/300" width="400" height="300" loading="lazy" alt="陆禹私信截图事件讨论封面"><span class="badge">半实锤</span></div>
+            <div class="body">
+              <h3>陆禹私信截图事件反转</h3>
+              <div class="meta"><span class="tag tag-hot">塌房实录</span><span class="tag">截图</span><span class="tag">当事人回应</span></div>
+              <p class="desc">爆料方放出 14 张私信截图，但时间戳与行程对不上。粉丝方已提交反证，事件从“塌房”转为“证据存疑”，值得持续跟踪。</p>
+              <div class="meta"><span class="heat">热度 94.2</span><span>· 更新 4h 前</span></div>
+            </div>
+          </article>
+
+          <article class="card" data-key="综艺 剪辑 争议 花絮 成片">
+            <div class="thumb"><img src="https://picsum.photos/seed/guazongyi03/400/300" width="400" height="300" loading="lazy" alt="综艺成片与花絮剪辑争议画面对比"><span class="badge">对比</span></div>
+            <div class="body">
+              <h3>《夜航餐厅》剪辑争议</h3>
+              <div class="meta"><span class="tag tag-blue">综艺剪辑</span><span class="tag">成片对比</span><span class="tag">花絮</span></div>
+              <p class="desc">成片里嘉宾冲突被剪成三段，花絮却显示中间有 20 分钟和解片段。剪辑顺序被打乱是这次争议的核心，节目组尚未回应。</p>
+              <div class="meta"><span class="heat">热度 89.7</span><span>· 更新 6h 前</span></div>
+            </div>
+          </article>
+
+          <article class="card" data-key="直播 带货 翻车 成分 售后">
+            <div class="thumb"><img src="https://picsum.photos/seed/guazhibo04/400/300" width="400" height="300" loading="lazy" alt="直播间带货成分争议产品截图"><span class="badge">进行中</span></div>
+            <div class="body">
+              <h3>主播“橙子酱”成分门</h3>
+              <div class="meta"><span class="tag tag-gold">直播翻车</span><span class="tag">成分表</span><span class="tag">退款</span></div>
+              <p class="desc">第三方检测显示主推精华某成分含量不足标注值三成，直播间已下架该品并开启退款。争议焦点在于批次差异还是宣传失实。</p>
+              <div class="meta"><span class="heat">热度 87.4</span><span>· 更新 8h 前</span></div>
+            </div>
+          </article>
+
+          <article class="card" data-key="合约 纠纷 工作室 变更 解约">
+            <div class="thumb"><img src="https://picsum.photos/seed/guahaiyue05/400/300" width="400" height="300" loading="lazy" alt="合约纠纷工作室变更工商信息封面"><span class="badge">文书</span></div>
+            <div class="body">
+              <h3>海悦娱乐与旗下艺人解约</h3>
+              <div class="meta"><span class="tag tag-blue">合约纠纷</span><span class="tag">工商变更</span><span class="tag">诉讼</span></div>
+              <p class="desc">公开工商信息显示工作室股权已变更，双方就违约金金额进入诉讼阶段。文书比小作文更硬，这条属于可核查的实料。</p>
+              <div class="meta"><span class="heat">热度 85.1</span><span>· 更新 10h 前</span></div>
+            </div>
+          </article>
+
+          <article class="card" data-key="粉丝 撕番 番位 海报 排序">
+            <div class="thumb"><img src="https://picsum.photos/seed/guasifan06/400/300" width="400" height="300" loading="lazy" alt="影视剧海报番位排序争议封面"><span class="badge">热议</span></div>
+            <div class="body">
+              <h3>《长夜有灯》番位排序争议</h3>
+              <div class="meta"><span class="tag tag-hot">粉丝撕番</span><span class="tag">海报</span><span class="tag">片方回应</span></div>
+              <p class="desc">双人海报左右排布引发两方粉丝互撕，片方解释“按角色出场顺序”。番位在合同里通常有明确条款，值得看后续是否公示。</p>
+              <div class="meta"><span class="heat">热度 82.8</span><span>· 更新 12h 前</span></div>
+            </div>
+          </article>
+
+          <article class="card" data-key="旧瓜 复查 澄清 律师声明 撤诉">
+            <div class="thumb"><img src="https://picsum.photos/seed/guajiugua07/400/300" width="400" height="300" loading="lazy" alt="旧瓜复查律师声明与撤诉公告封面"><span class="badge">已澄清</span></div>
+            <div class="body">
+              <h3>2023 年“夜会门”正式撤诉</h3>
+              <div class="meta"><span class="tag tag-new">旧瓜复查</span><span class="tag">律师声明</span><span class="tag">撤诉</span></div>
+              <p class="desc">当年被指夜会制片人的艺人公布法院撤诉裁定，原始爆料账号已删除内容。这条属于典型的“旧瓜翻案”，适合补进时间线。</p>
+              <div class="meta"><span class="heat">热度 79.5</span><span>· 更新 1d 前</span></div>
+            </div>
+          </article>
+
+          <article class="card" data-key="站姐 路透 行程 偷拍 边界">
+            <div class="thumb"><img src="https://picsum.photos/seed/guazhanjie08/400/300" width="400" height="300" loading="lazy" alt="站姐路透与偷拍边界讨论封面"><span class="badge">讨论</span></div>
+            <div class="body">
+              <h3>站姐路透与偷拍边界之争</h3>
+              <div class="meta"><span class="tag tag-blue">行业讨论</span><span class="tag">路透</span><span class="tag">隐私</span></div>
+              <p class="desc">某剧组发声明抵制代拍，站姐群体回应“公开行程不算偷拍”。这条不涉及具体艺人塌房，但决定了后续瓜点的证据能否成立。</p>
+              <div class="meta"><span class="heat">热度 76.2</span><span>· 更新 1d 前</span></div>
+            </div>
+          </article>
+        </div>
+        <div class="no-result" id="noResult">没有找到匹配的瓜点，换个关键词试试，例如“恋情”“剪辑”“合约”。</div>
+      </section>
+
+      <!-- 3 最新动态 -->
+      <section class="section" id="feed">
+        <div class="sec-head">
+          <h2>今日速递 · 实时更新</h2>
+          <span class="sub">最近 24 小时 · 10 条</span>
+        </div>
+        <ul class="feed">
+          <li><span class="time">21:04</span><span class="txt"><b>沈知遥工作室</b>发布简短声明“私人行程不予回应”，未否认恋情，被解读为默认。</span></li>
+          <li><span class="time">20:31</span><span class="txt"><b>橙子酱直播间</b>公布退款方案：涉事精华全额退，另补偿 30 元无门槛券。</span></li>
+          <li><span class="time">19:47</span><span class="txt"><b>《夜航餐厅》</b>节目组放出 6 分钟未播花絮，回应剪辑争议，冲突前确有和解片段。</span></li>
+          <li><span class="time">18:20</span><span class="txt"><b>陆禹</b>方委托律师发函，要求爆料账号 24 小时内删除并道歉，否则起诉。</span></li>
+          <li><span class="time">17:05</span><span class="txt"><b>海悦娱乐</b>诉讼案新增开庭公告，定于下月 12 日首次庭审，违约金标的 2,300 万。</span></li>
+          <li><span class="time">15:38</span><span class="txt"><b>《长夜有灯》</b>片方发布正式番位说明，确认按合同排序，海报将重新排版。</span></li>
+          <li><span class="time">14:12</span><span class="txt"><b>“夜会门”</b>原始爆料账号被平台封禁，历史内容全部清空，评论区已关闭。</span></li>
+          <li><span class="time">12:50</span><span class="txt"><b>某剧组</b>与代拍平台达成协议，公开行程可拍、非公开场地禁拍，行业首个书面约定。</span></li>
+          <li><span class="time">11:26</span><span class="txt"><b>新瓜预告</b>：某选秀出身艺人与经纪公司分成比例争议，明日放出合同关键页。</span></li>
+          <li><span class="time">09:00</span><span class="txt"><b>早间汇总</b>：今日共 27 条新增瓜点，其中实锤 4 条、半实锤 9 条、传闻 14 条。</span></li>
+        </ul>
+      </section>
+
+      <!-- 4 分类入口 -->
+      <section class="section" id="catEntry">
+        <div class="sec-head">
+          <h2>按类型找瓜</h2>
+          <span class="sub">8 个垂类 · 点击进入对应频道</span>
+        </div>
+        <div class="cats">
+          <a class="cat" href="#picks"><b>恋情瓜</b><span>同款、同小区、行程重叠</span></a>
+          <a class="cat" href="#picks"><b>塌房实录</b><span>私信、聊天记录、当事人回应</span></a>
+          <a class="cat" href="#picks"><b>综艺剪辑</b><span>成片对比、未播花絮</span></a>
+          <a class="cat" href="#picks"><b>直播翻车</b><span>成分、价格、售后争议</span></a>
+          <a class="cat" href="#picks"><b>合约纠纷</b><span>工商变更、诉讼、解约</span></a>
+          <a class="cat" href="#picks"><b>网红带货争议</b><span>检测报告、批次差异</span></a>
+          <a class="cat" href="#picks"><b>粉丝撕番</b><span>海报排序、合同条款</span></a>
+          <a class="cat" href="#picks"><b>旧瓜复查</b><span>撤诉、辟谣、时间线补录</span></a>
+        </div>
+      </section>
+
+      <!-- 5 深度解析 -->
+      <section class="section" id="deep">
+        <div class="sec-head">
+          <h2>深度解析：一条瓜是怎么被判定真假的</h2>
+          <span class="sub">主体阅读区 · 约 480 字</span>
+        </div>
+        <div class="deep">
+          <h3>证据分三层，先认层级再看热度</h3>
+          <p>爆料的可信度不取决于转发量，而取决于证据类型。判断一条瓜，先看它属于哪一层：</p>
+          <ul>
+            <li><b>实锤层：</b>多角度视频、法院文书、官方公告、当事人承认。例如“沈知遥同返小区”有多晚连续画面与车牌一致，属于可核查的影像证据。</li>
+            <li><b>半实锤层：</b>单方截图、匿名录音、品牌突然撤物料。这类线索方向可能对，但细节常被加工，需要等当事人回应或第二信源。</li>
+            <li><b>传闻层：</b>纯文字爆料、无出处的“内部人士”、二次转述。传播快但翻车率最高，适合当话题看，不适合当结论传。</li>
+          </ul>
+
+          <h3>不同类型的瓜，硬证据长什么样</h3>
+          <div class="compare">
+            <div class="col">
+              <h4>恋情瓜 / 塌房实录</h4>
+              <p>看时间戳是否连续、地点是否可定位、当事人是否同框。截图类要核对头像、昵称、聊天时间与公开行程是否冲突。</p>
+            </div>
+            <div class="col">
+              <h4>合约纠纷 / 带货争议</h4>
+              <p>看工商变更、开庭公告、检测报告、批次编号。文书与检测比任何小作文都硬，且可反向查到出具机构。</p>
+            </div>
+          </div>
+
+          <h3>为什么“反转”总在 48 小时内出现</h3>
+          <p>大多数爆料方会在热度最高时放出第一波材料，被爆料方通常在 24 至 48 小时内回应——律师函、工作室声明、完整花絮、检测报告。这个窗口期决定了瓜的走向：<b>沉默</b>往往被解读为默认，<b>快速否认并附证据</b>则容易翻案，<b>只发声明不给证据</b>通常会让热度再涨一轮。看瓜时不妨先记下时间点，等窗口期过去再下判断。</p>
+
+          <h3>剪辑类争议要看成片，不看片段</h3>
+          <p>综艺剪辑争议的核心是顺序与删减。只看一段冲突画面容易被带节奏，正确做法是对比成片、花絮、嘉宾直播口述三条线。若花絮里存在成片被删的和解段落，说明问题出在剪辑而非关系本身。《夜航餐厅》这次就是典型样本。</p>
+        </div>
+      </section>
+
+      <!-- 6 体验指南 -->
+      <section class="section" id="guide">
+        <div class="sec-head">
+          <h2>吃瓜指南：从哪条开始看，怎么判断值不值得追</h2>
+          <span class="sub">消费路径 · 4 步</span>
+        </div>
+        <div class="steps">
+          <div class="step">
+            <div><h3>先看有文书的，再看有视频的</h3><p>合约纠纷、撤诉公告这类带官方文书的条目信息密度最高，几分钟就能看明白来龙去脉。其次是多角度视频，最后才是纯截图。</p></div>
+          </div>
+          <div class="step">
+            <div><h3>判断这条瓜有没有“第二信源”</h3><p>只有一方爆料的条目先放一放。出现第二家媒体、品牌方动作、剧组声明时，可信度会明显抬升，这时再投入时间跟。</p></div>
+          </div>
+          <div class="step">
+            <div><h3>同类瓜横向比一比</h3><p>恋情瓜比的是证据连续性，塌房瓜比的是当事人回应速度，带货争议比的是检测机构资质。用同一把尺子比，才不会被情绪带走。</p></div>
+          </div>
+          <div class="step">
+            <div><h3>旧瓜复查值得单独看</h3><p>撤诉、辟谣、账号封禁往往能改写整条时间线。追新瓜之余，每月花十分钟回看旧瓜复查，对判断新瓜会更有帮助。</p></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 7 FAQ -->
+      <section class="section" id="faq">
+        <div class="sec-head">
+          <h2>常见问题</h2>
+          <span class="sub">6 个高频疑问</span>
+        </div>
+        <div class="faq">
+          <details>
+            <summary>84吃瓜爆料的瓜点一般多久更新一次？</summary>
+            <div class="ans">固定每天 9:00 与 21:00 两次汇总更新，突发实锤会即时加更。传闻类条目会在 48 小时核实窗口后标注“已核实”或“未证实”，不会一直挂着模糊状态。</div>
+          </details>
+          <details>
+            <summary>“实锤”和“半实锤”到底差在哪？</summary>
+            <div class="ans">实锤指多角度视频、法院文书、官方公告或当事人承认；半实锤指单方截图、匿名录音、品牌突然撤物料等方向可能对但细节易被加工的材料。两者在卡片角标上有明确区分。</div>
+          </details>
+          <details>
+            <summary>第一次看吃瓜爆料，从哪个条目开始比较好？</summary>
+            <div class="ans">建议从带文书的条目入手，比如“海悦娱乐解约诉讼”或“夜会门撤诉”，事实链完整、不需要背景知识。看完再去看恋情瓜和剪辑争议，会更容易判断证据强弱。</div>
+          </details>
+          <details>
+            <summary>综艺剪辑争议为什么总在播出后几天才爆？</summary>
+            <div class="ans">因为需要等花絮、嘉宾直播口述、现场观众repo陆续出现，才能和成片对比。播出当晚只有成片一条线，很难判断是剪辑问题还是关系问题，通常 2 至 3 天后证据才齐。</div>
+          </details>
+          <details>
+            <summary>直播带货争议里，检测报告要看哪些项？</summary>
+            <div class="ans">先看出具机构是否有 CMA 或 CNAS 资质，再看检测批次是否与售卖批次一致，最后看检测项目是否覆盖争议成分。三项都对得上，才算有效反证，否则只能算“批次差异”的讨论。</div>
+          </details>
+          <details>
+            <summary>粉丝撕番这类争议，有客观判断标准吗？</summary>
+            <div class="ans">有。番位在合同里通常写明排序方式，海报、片头、宣传物料都要一致。若片方能公示合同条款或正式说明，争议基本能落地；只靠粉丝互撕而没有合同依据的，多数会不了了之。</div>
+          </details>
+        </div>
+      </section>
+
+      <!-- 8 用户评论 -->
+      <section class="section" id="comments">
+        <div class="sec-head">
+          <h2>瓜友怎么说</h2>
+          <span class="sub">14 条真实语气评论</span>
+        </div>
+        <div class="comments">
+          <div class="cmt"><div class="top"><span class="av" style="background:#ff9fbb">柠</span><span class="nick">柠檬不酸</span><span class="when">2 小时前</span></div><p class="txt">沈知遥那条时间线做得挺细，三晚都有画面，比之前那些只有一张糊图的靠谱多了。</p></div>
+          <div class="cmt"><div class="top"><span class="av" style="background:#93c3ff">夜</span><span class="nick">夜航船员</span><span class="when">3 小时前</span></div><p class="txt">《夜航餐厅》花絮一放出来，剪辑争议基本清楚了，冲突前面确实有和解，节目组这波删得有点狠。</p></div>
+          <div class="cmt"><div class="top"><span class="av" style="background:#7ee3c2">橙</span><span class="nick">橙子不加冰</span><span class="when">4 小时前</span></div><p class="txt">成分门那个检测报告我看了，机构资质没问题，但批次号对不上，还是先等官方回应吧。</p></div>
+          <div class="cmt"><div class="top"><span class="av" style="background:#ffd98a">老</span><span class="nick">老瓜农</span><span class="when">5 小时前</span></div><p class="txt">夜会门撤诉这条才是真该上热榜的，当年多少人转发，现在澄清了反而没人看。</p></div>
+          <div class="cmt"><div class="top"><span class="av" style="background:#ff9fbb">陆</span><span class="nick">陆禹的猫</span><span class="when">6 小时前</span></div><p class="txt">私信截图时间戳和行程对不上，粉丝反证也放出来了，先观望，别急着定性。</p></div>
+          <div class="cmt"><div class="top"><span class="av" style="background:#93c3ff">长</span><span class="nick">长夜追剧人</span><span class="when">7 小时前</span></div><p class="txt">番位这事片方终于发说明了，合同排序就按合同来，粉丝撕来撕去真的没必要。</p></div>
+          <div class="cmt"><div class="top"><span class="av" style="background:#7ee3c2">海</span><span class="nick">海悦前员工</span><span class="when">8 小时前</span></div><p class="txt">解约那事圈内早有风声，工商变更一出来就实了，违约金标的 2300 万不算离谱。</p></div>
+          <div class="cmt"><div class="top"><span class="av" style="background:#ffd98a">代</span><span class="nick">代拍退退退</span><span class="when">9 小时前</span></div><p class="txt">剧组和代拍签书面约定这条挺新鲜，公开行程可拍、非公开禁拍，算是划了条线。</p></div>
+          <div class="cmt"><div class="top"><span class="av" style="background:#ff9fbb">吃</span><span class="nick">吃瓜不站队</span><span class="when">10 小时前</span></div><p class="txt">中性说一句，这站把实锤和传闻分得很清楚，看的时候心里有数，不至于被带节奏。</p></div>
+          <div class="cmt"><div class="top"><span class="av" style="background:#93c3ff">路</span><span class="nick">路人甲阿远</span><span class="when">12 小时前</span></div><p class="txt">建议多放点法院文书类的，那种看起来最踏实，截图类的看多了真的会麻木。</p></div>
+          <div class="cmt"><div class="top"><span class="av" style="background:#7ee3c2">剪</span><span class="nick">剪辑师小林</span><span class="when">14 小时前</span></div><p class="txt">从专业角度说，成片顺序被打乱确实是剪辑问题，但也要看是不是时长限制，不能全怪节目组。</p></div>
+          <div class="cmt"><div class="top"><span class="av" style="background:#ffd98a">追</span><span class="nick">追瓜三年</span><span class="when">16 小时前</span></div><p class="txt">旧瓜复查这个栏目值得夸，撤诉、辟谣都补进时间线了，比只看新瓜完整得多。</p></div>
+          <div class="cmt"><div class="top"><span class="av" style="background:#ff9fbb">小</span><span class="nick">小满不困</span><span class="when">18 小时前</span></div><p class="txt">新瓜预告说明天放合同关键页，蹲一个，这种带文书的比纯爆料有意思。</p></div>
+          <div class="cmt"><div class="top"><span class="av" style="background:#93c3ff">冷</span><span class="nick">冷静看戏</span><span class="when">20 小时前</span></div><p class="txt">直播翻车退款方案出来了，全额退加补偿券还算有诚意，就看后面执行到不到位。</p></div>
+        </div>
+      </section>
+
+      <!-- 9 相关资讯 -->
+      <section class="section" id="news">
+        <div class="sec-head">
+          <h2>相关资讯</h2>
+          <span class="sub">6 条近期动态</span>
+        </div>
+        <div class="news">
+          <article>
+            <div class="thumb"><img src="https://picsum.photos/seed/guaxinwen01/600/450" width="600" height="450" loading="lazy" alt="平台上线爆料证据标注规范资讯配图"></div>
+            <div><div class="date">2026-12-03</div><h3>平台上线“爆料证据标注”规范</h3><p>多家内容平台要求娱乐爆料类内容标注证据类型，截图类需注明来源与时间，未标注将被限流。</p></div>
+          </article>
+          <article>
+            <div class="thumb"><img src="https://picsum.photos/seed/guaxinwen02/600/450" width="600" height="450" loading="lazy" alt="综艺未播花絮公开机制调整资讯配图"></div>
+            <div><div class="date">2026-12-02</div><h3>综艺未播花絮公开机制调整</h3><p>多档节目开始在正片后 48 小时内放出完整花絮，回应剪辑争议，观众可自行对比成片顺序。</p></div>
+          </article>
+          <article>
+            <div class="thumb"><img src="https://picsum.photos/seed/guaxinwen03/600/450" width="600" height="450" loading="lazy" alt="直播带货成分检测公示新规资讯配图"></div>
+            <div><div class="date">2026-12-01</div><h3>直播带货成分检测公示新规落地</h3><p>涉化妆品类直播需在商品页公示检测机构与批次号，消费者可凭批次号自行核验。</p></div>
+          </article>
+          <article>
+            <div class="thumb"><img src="https://picsum.photos/seed/guaxinwen04/600/450" width="600" height="450" loading="lazy" alt="粉丝撕番争议合同条款公示讨论配图"></div>
+            <div><div class="date">2026-11-29</div><h3>番位争议推动合同条款公示讨论</h3><p>业内讨论在宣传物料中标注排序依据，减少粉丝互撕，已有片方试行在片尾注明排序方式。</p></div>
+          </article>
+          <article>
+            <div class="thumb"><img src="https://picsum.photos/seed/guaxinwen05/600/450" width="600" height="450" loading="lazy" alt="代拍与剧组书面约定行业动态配图"></div>
+            <div><div class="date">2026-11-27</div><h3>首个剧组与代拍书面约定出现</h3><p>约定明确公开行程可拍、非公开场地禁拍，违规者列入合作黑名单，被视为行业边界尝试。</p></div>
+          </article>
+          <article>
+            <div class="thumb"><img src="https://picsum.photos/seed/guaxinwen06/600/450" width="600" height="450" loading="lazy" alt="旧瓜复查栏目撤诉辟谣内容增长配图"></div>
+            <div><div class="date">2026-11-25</div><h3>旧瓜复查类内容阅读量上涨</h3><p>撤诉、辟谣、账号封禁类复查内容近一月阅读量上涨四成，用户更关注事件最终结论。</p></div>
+          </article>
+        </div>
+      </section>
+
+      <!-- 10 相关推荐 -->
+      <section class="section" id="reco">
+        <div class="sec-head">
+          <h2>延伸方向</h2>
+          <span class="sub">8 个可继续深挖的方向</span>
+        </div>
+        <div class="reco">
+          <a href="#deep">证据强度分层怎么判</a>
+          <a href="#guide">48 小时回应窗口</a>
+          <a href="#picks">同款穿搭证据链</a>
+          <a href="#picks">工商变更查询方法</a>
+          <a href="#faq">检测报告资质识别</a>
+          <a href="#picks">番位合同条款</a>
+          <a href="#news">代拍边界约定</a>
+          <a href="#comments">旧瓜复查清单</a>
+        </div>
+      </section>
+
+      <!-- 11 热榜 -->
+      <section class="section" id="rank">
+        <div class="sec-head">
+          <h2>本周瓜点热榜</h2>
+          <span class="sub">按综合热度排序 · 前 3 名标色</span>
+        </div>
+        <div class="rank">
+          <ol>
+            <li><span class="nm">沈知遥同返小区</span><span class="tagline">恋情瓜 · 实锤</span><span class="heat">98.6</span></li>
+            <li><span class="nm">陆禹私信截图反转</span><span class="tagline">塌房实录 · 半实锤</span><span class="heat">94.2</span></li>
+            <li><span class="nm">《夜航餐厅》剪辑争议</span><span class="tagline">综艺剪辑 · 对比</span><span class="heat">89.7</span></li>
+            <li><span class="nm">橙子酱成分门</span><span class="tagline">直播翻车 · 进行中</span><span class="heat">87.4</span></li>
+            <li><span class="nm">海悦娱乐解约诉讼</span><span class="tagline">合约纠纷 · 文书</span><span class="heat">85.1</span></li>
+            <li><span class="nm">《长夜有灯》番位说明</span><span class="tagline">粉丝撕番 · 热议</span><span class="heat">82.8</span></li>
+            <li><span class="nm">夜会门正式撤诉</span><span class="tagline">旧瓜复查 · 已澄清</span><span class="heat">79.5</span></li>
+            <li><span class="nm">代拍书面约定</span><span class="tagline">行业讨论 · 边界</span><span class="heat">76.2</span></li>
+          </ol>
+        </div>
+      </section>
+    </div>
+  </div>
+</main>
+
+<footer class="site-foot">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <div class="brand">
+          <svg class="mark" viewBox="0 0 40 40" aria-hidden="true">
+            <circle cx="20" cy="20" r="18" fill="none" stroke="#ff5c8a" stroke-width="3"/>
+            <circle cx="16" cy="24" r="2.4" fill="#ff5c8a"/>
+            <circle cx="25" cy="23" r="1.6" fill="#b46bff"/>
+          </svg>
+          <span class="name">84吃瓜爆料</span>
+        </div>
+        <p>聚合娱乐圈与网红圈爆料线索，按证据强度分层标注，帮你分清实锤、半实锤与传闻。</p>
+      </div>
+      <div class="foot-col">
+        <h4>热门频道</h4>
+        <a href="#picks">恋情瓜</a>
+        <a href="#picks">塌房实录</a>
+        <a href="#picks">综艺剪辑</a>
+        <a href="#picks">直播翻车</a>
+      </div>
+      <div class="foot-col">
+        <h4>看懂爆料</h4>
+        <a href="#deep">证据强度分层</a>
+        <a href="#guide">吃瓜消费路径</a>
+        <a href="#faq">常见问题</a>
+        <a href="#rank">本周热榜</a>
+      </div>
+      <div class="foot-col">
+        <h4>栏目入口</h4>
+        <a href="#overview">领域概览</a>
+        <a href="#feed">今日速递</a>
+        <a href="#news">相关资讯</a>
+        <a href="#comments">瓜友评论</a>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 84吃瓜爆料 · 内容为爆料线索整理，热度与评分为站内示例数据，事实以当事人及官方公告为准。</span>
+      <span>每日 9:00 / 21:00 更新</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var q=document.getElementById('q');
+  var grid=document.getElementById('pickGrid');
+  var noRes=document.getElementById('noResult');
+  if(!q||!grid)return;
+  var cards=Array.prototype.slice.call(grid.querySelectorAll('.card'));
+  function run(){
+    var kw=q.value.trim().toLowerCase();
+    var shown=0;
+    cards.forEach(function(c){
+      var key=(c.getAttribute('data-key')||'')+c.textContent.toLowerCase();
+      var ok=!kw||key.indexOf(kw)>-1;
+      c.classList.toggle('is-hidden',!ok);
+      if(ok)shown++;
+    });
+    noRes.style.display=shown===0?'block':'none';
+  }
+  q.addEventListener('input',run);
+})();
+</script>
+</body>
+  </html>
